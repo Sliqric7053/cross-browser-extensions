@@ -2,6 +2,20 @@
 
 # CrossBrowserExtensions
 
+Dark Mood 2 is a small Chromium Manifest V3 example: click the toolbar icon to
+toggle the page filter. Test on a normal web page, not a protected browser page.
+
+## Build and load the example
+
+1. Install the locked dependencies with `npm ci` in a compatible Angular 13 environment.
+2. Run `npm run build -- app-web-extension`.
+3. Open `chrome://extensions`, enable Developer mode, and choose **Load unpacked**.
+4. Select `dist/apps/app-web-extension`. Open a normal web page, then click the
+   extension icon twice to check that the filter turns on and off.
+
+This is an example, not a browser-store release. Firefox support has not been
+verified.
+
 This project was generated using [Nx](https://nx.dev).
 
 <p style="text-align: center;"><img src="https://raw.githubusercontent.com/nrwl/nx/master/images/nx-logo.png" width="450"></p>
