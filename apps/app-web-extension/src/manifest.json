@@ -4,7 +4,7 @@
   "description": "Build Cross-Browser Extensions with Nx+Angular",
   "manifest_version": 3,
   "action": {
-    "default_icon": "apps/app-web-extension/src/assets/get_started128.png"
+    "default_icon": "assets/get_started128.png"
   },
   "background": {
     "service_worker": "background.js"
